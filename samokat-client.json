@@ -12,7 +12,6 @@
   "response_types": [
     "code"
   ],
-  "scope": "mcp.samokat.showcase:view",
   "application_type": "native",
   "client_uri": "https://github.com/NaumovDP/delivery-oauth",
   "token_endpoint_auth_methods_supported": [
